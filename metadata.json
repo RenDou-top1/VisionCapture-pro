@@ -1,0 +1,5 @@
+{
+  "name": "VisionCapture Pro",
+  "description": "A professional desktop mirroring tool with transparent, frameless, and always-on-top window support, featuring glassmorphism UI and advanced screen capture capabilities.",
+  "requestFramePermissions": ["display-capture"]
+}
